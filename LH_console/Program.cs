@@ -185,7 +185,7 @@ namespace LH_console
             enum_devices = devices.ToList();
             Console.Clear();
             Console.ForegroundColor = ConsoleColor.White;
-            Console.Write($"Lighthouse Internal Serial Debugger V{ver} by ");
+            Console.Write($"Lighthouse Uart Console {ver} by ");
             Console.ForegroundColor = ConsoleColor.Magenta;
             Console.WriteLine("@Zuwaii_ 2024.\r\n");
             Console.ForegroundColor = ConsoleColor.Yellow;
