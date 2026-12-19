@@ -25,6 +25,7 @@ Some extra's in here, when calling the battery command on the Tundra Tracker, th
 
 # Building
 Clone the repo and add the dependency HIDLibrary. It's not the best library but does it's job.
+Uses 4.7.2 Dot net~ 
 
 # Notes
 No AI involved, I kept this tool private for a while. This process was done by manually reversing engineering and poking around USB endpoints and getting back results. Sending packages back and getting a response, I was able to create this tool.
