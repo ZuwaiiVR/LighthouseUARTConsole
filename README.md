@@ -8,7 +8,11 @@ Valve Index HMD
 Valve Index Knuckles
 HTC Vive Trackers 3
 Tundra Trackers
-Pimax 8KX hmd tracker
+Pimax 8KX hmd tracker.
+
+<img width="1113" height="626" alt="WindowsTerminal_EAJAojHx4i" src="https://github.com/user-attachments/assets/fd391626-a8bf-43a9-856e-35d2b077ece7" />
+
+Some extra's in here, when calling the battery command on the Tundra Tracker, this program automaticly translate the raw hex values into data, following the datasheet from the battery charger.
 
 
 # Building
