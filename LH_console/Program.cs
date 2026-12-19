@@ -18,7 +18,6 @@ namespace LH_console
         static HidDevice _device = null;
         static bool debugconsole_active = false;
         static bool ReadReport_Active = false;
-        static bool ConsoleAvailable = false;
         static bool disconnected = false;
         static string ver = "v1.03";
 
